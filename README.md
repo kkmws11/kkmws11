@@ -3,7 +3,7 @@
 </p>
 
 
-<h1 align="center">Hi 👋, I'm Kaizaa</h1>
+<h1 align="center">Hi 👋, I'm Kai</h1>
 <h3 align="center">A passionate developer from around the world</h3>
 
 <p align="center"> 
@@ -13,7 +13,7 @@
 ---
 
 🌟 **About Me**
-- 🔭 Currently working on **A Minecraft Server**
+- 🔭 Currently working on **Something**
 - 🌱 Currently learning **Node.js, Game development**
 - 📫 Reach me at: **[kai@komsan.me](mailto:kai@komsan.me)**
 - 👨‍💻 View all my projects: **[https://komsan.me](https://komsan.me)**
