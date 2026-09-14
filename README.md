@@ -15,7 +15,7 @@
 🌟 **About Me**
 - 🔭 Currently working on **A Minecraft Server**
 - 🌱 Currently learning **Node.js, Game development**
-- 📫 Reach me at: **[komsan.mawonkanong@komsan.me](mailto:komsan.mawonkanong@komsan.me)**
+- 📫 Reach me at: **[kai@komsan.me](mailto:kai@komsan.me)**
 - 👨‍💻 View all my projects: **[https://komsan.me](https://komsan.me)**
 
 ---
