@@ -1,7 +1,3 @@
-<p align="center"> 
-  <img src="/Black Elegant Collage Artist Portfolio Presentation.png" alt="kkmws11" /> 
-</p>
-
 
 <h1 align="center">Hi 👋, I'm Kai</h1>
 <h3 align="center">A passionate developer from around the world</h3>
